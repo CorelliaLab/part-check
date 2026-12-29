@@ -1,0 +1,8 @@
+{
+"basis":"hypothetical design review, no production approval",
+"rail_error":0.05,"extra_resistance_fraction":0.005,"reserve_fraction":0.05,
+"led_V":[1.7,2.4],"led_mA":[1,4],"cc_ohm":[4590,5610],
+"pull_drive_mA":0.4,"pull_drop_V":0.15,"pull_leak_A":0.000010,
+"switch_drive_mA":4,"switch_drop_V":0.1,"switch_leak_A":0.00005,
+"power_fraction":0.5,"boot_low":0.2,"boot_high":0.8,"boot_reserve":0.02
+}

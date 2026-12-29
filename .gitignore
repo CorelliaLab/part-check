@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+budget/*/joint.csv
+budget/*/trials.csv
+my_queue.csv

@@ -1,0 +1,151 @@
+ref,value,original,pcb_match,role,net,V,baseline,raw,guarded,changed_value
+C1,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C2,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C3,6800pF,,True,unmodeled,,,unknown,0,0,0
+C4,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C5,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C6,10uF,CL21B106KOQNNNF,True,unmodeled,,,unknown,0,0,0
+C7,10uF,CL21B106KOQNNNF,True,unmodeled,,,unknown,0,0,0
+C8,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C9,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C10,22uF,CL21A226KOQNNNG,True,unmodeled,,,unknown,0,0,0
+C11,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C12,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C13,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C14,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C15,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C16,10uF,CL10A106MP8NNNC,True,unmodeled,,,unknown,0,0,0
+C17,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C18,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C19,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C20,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C21,10uF,CL10A106MP8NNNC,True,unmodeled,,,unknown,0,0,0
+C22,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C23,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C24,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C25,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C26,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C27,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C28,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C42,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C43,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C56,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C57,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C58,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C59,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C60,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C61,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+D1,Yellow,LTST-C190YKT,True,unmodeled,,,unknown,0,0,0
+D2,Yellow,LTST-C190YKT,True,unmodeled,,,unknown,0,0,0
+D3,Yellow,LTST-C190YKT,True,unmodeled,,,unknown,0,0,0
+D4,Yellow,LTST-C190YKT,True,unmodeled,,,unknown,0,0,0
+F1,350mA,0ZCK0035FF2G,True,unmodeled,,,unknown,0,0,0
+FID1,Fiducial,,False,unmodeled,,,unknown,0,0,0
+FID2,Fiducial,,False,unmodeled,,,unknown,0,0,0
+FID3,Fiducial,,False,unmodeled,,,unknown,0,0,0
+J1,Conn_01x06,,True,unmodeled,,,unknown,0,0,0
+J2,Conn_01x04,,True,unmodeled,,,unknown,0,0,0
+J3,613012243121,613012243121,True,unmodeled,,,unknown,0,0,0
+J4,TT04_BREAKOUT_REVB,95157-440LF x 2,True,unmodeled,,,unknown,0,0,0
+J5,613012243121,613012243121,True,unmodeled,,,unknown,0,0,0
+J6,613012243121,613012243121,True,unmodeled,,,unknown,0,0,0
+J7,Conn_01x02,10129380-902001BLF,True,unmodeled,,,unknown,0,0,0
+J8,Conn_01x03,,True,unmodeled,,,unknown,0,0,0
+J9,Conn_01x24,PRPC024SAAN-RC,True,unmodeled,,,unknown,0,0,0
+J12,613012243121,613012243121,True,unmodeled,,,unknown,0,0,0
+J13,613012243121,613012243121,True,unmodeled,,,unknown,0,0,0
+J14,613012243121,613012243121,True,unmodeled,,,unknown,0,0,0
+J15,USB4500-03-0-A_REVA,USB4500-03-0-A,True,unmodeled,,,unknown,0,0,0
+J16,2x20_P2.54mm_Pinheader,95157-440LF,True,unmodeled,,,unknown,0,0,0
+J17,Conn_01x03,,True,unmodeled,,,unknown,0,0,0
+J18,2x20_P2.54mm_Pinheader,95157-440LF,True,unmodeled,,,unknown,0,0,0
+JP1,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP2,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP3,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP4,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP5,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP6,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP7,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+JP8,SolderJumper_2_Bridged,,True,unmodeled,,,unknown,0,0,0
+MT1,MountingHole_Pad,DNP,True,unmodeled,,,unknown,0,0,0
+MT2,MountingHole_Pad,DNP,True,unmodeled,,,unknown,0,0,0
+MT3,MountingHole_Pad,DNP,True,unmodeled,,,unknown,0,0,0
+MT4,MountingHole_Pad,DNP,True,unmodeled,,,unknown,0,0,0
+NT1,NetTie_2,,True,unmodeled,,,unknown,0,0,0
+R1,1k,CR0402-FX-1001GLF,True,switch,Net-(R1-Pad2),3.3,trial OK,3,3,2
+R2,1k,CR0402-FX-1001GLF,True,switch,Net-(R2-Pad2),3.3,trial OK,3,3,2
+R3,1k,CR0402-FX-1001GLF,True,switch,Net-(R3-Pad2),3.3,trial OK,3,3,2
+R4,1k,CR0402-FX-1001GLF,True,switch,Net-(R4-Pad2),3.3,trial OK,3,3,2
+R5,1k,CR0402-FX-1001GLF,True,switch,Net-(R5-Pad2),3.3,trial OK,3,3,2
+R6,1k,CR0402-FX-1001GLF,True,switch,Net-(R6-Pad2),3.3,trial OK,3,3,2
+R7,47k,CR0603-FX-4642ELF,True,unmodeled,,,unknown,0,0,0
+R8,10k,RC0402FR-0710KL,True,unmodeled,,,unknown,0,0,0
+R9,10k,RC0402FR-0710KL,True,boot pair,,,unknown,0,0,0
+R10,1k,CR0402-FX-1001GLF,True,switch,Net-(R10-Pad2),3.3,trial OK,3,3,2
+R11,1k,CR0402-FX-1001GLF,True,switch,Net-(R11-Pad2),3.3,trial OK,3,3,2
+R12,10k,RC0402FR-0710KL,True,unmodeled,,,unknown,0,0,0
+R13,1k,CR0402-FX-1001GLF,True,unmodeled,,,unknown,0,0,0
+R14,1k,CR0402-FX-1001GLF,True,boot pair,,,unknown,0,0,0
+R15,1.2K,RC0402FR-071K2L,True,LED,Net-(D1-A),5,trial OK,3,3,2
+R16,1M,,True,unmodeled,,,unknown,0,0,0
+R17,510,RC0402FR-07510RL,True,LED,Net-(D2-A),3.3,trial OK,5,4,3
+R18,0R,RC0402FR-070RL,True,unmodeled,,,unknown,0,0,0
+R19,510,RC0402FR-07510RL,True,unmodeled,,,unknown,0,0,0
+R20,5.1k,AC0402FR-135K1L,True,CC,/CC2,3.3,trial OK,2,2,1
+R21,5.1k,AC0402FR-135K1L,True,CC,/CC1,3.3,trial OK,2,2,1
+R22,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R23,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R24,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R25,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R26,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R27,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R28,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R29,68R,RC0402FR-0768RL,True,unmodeled,,,unknown,0,0,0
+R30,10k,RC0402FR-0710KL,True,pull,ctrl_sel_inc,3.3,trial OK,3,2,1
+R31,10k,RC0402FR-0710KL,True,pull,ctrl_ena,3.3,trial OK,3,2,1
+R32,10k,RC0402FR-0710KL,True,pull,~{ctrl_sel_rst},3.3,trial OK,3,2,1
+R33,10k,RC0402FR-0710KL,True,unmodeled,,,unknown,0,0,0
+R41,47R,RMCF0402JT47R0,True,unmodeled,,,unknown,0,0,0
+R42,10k,RC0402FR-0710KL,True,unmodeled,,,unknown,0,0,0
+R43,10k,RC0402FR-0710KL,True,pull,Caravel_CSB,3.3,trial OK,3,2,1
+R44,10k,RC0402FR-0710KL,True,pull,Net-(U7-IO2),3.3,trial OK,3,2,1
+R45,10k,RC0402FR-0710KL,True,pull,Net-(U7-IO3),3.3,trial OK,3,2,1
+R46,10k,RC0402FR-0710KL,True,pull,Caravel_D0,3.3,trial OK,3,2,1
+R47,10k,RC0402FR-0710KL,True,pull,Caravel_D1,3.3,trial OK,3,2,1
+R48,10k,RC0402FR-0710KL,True,pull,Caravel_SCK,3.3,trial OK,3,2,1
+SW1,434121025816,434121025816,True,unmodeled,,,unknown,0,0,0
+SW2,434121025816,434121025816,True,unmodeled,,,unknown,0,0,0
+SW3,434121025816,434121025816,True,unmodeled,,,unknown,0,0,0
+SW4,418121270808,418121270808,True,unmodeled,,,unknown,0,0,0
+TP1,TestPoint,,True,unmodeled,,,unknown,0,0,0
+U1,157112V12700,157112V12700,True,unmodeled,,,unknown,0,0,0
+U2,TLV1117LV33,TLV1117LV33DCYR,True,unmodeled,,,unknown,0,0,0
+U3,AP2112K-1.8,AP2112K-1.8TRG1,True,unmodeled,,,unknown,0,0,0
+U4,74CBTLV3257,"74CBTLV3257PW,118",False,unmodeled,,,unknown,0,0,0
+U7,W25Q32JVSS,W25Q32JVSSIQ,True,unmodeled,,,unknown,0,0,0
+X1,20MHz,830208220401,True,unmodeled,,,unknown,0,0,0
+C29,6pF,CC0402BRNPO9BN6R0,True,unmodeled,,,unknown,0,0,0
+C30,6pF,CC0402BRNPO9BN6R0,True,unmodeled,,,unknown,0,0,0
+C31,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C32,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C33,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C34,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C35,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C36,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C37,1uF,CL10A105KA8NNNC,True,unmodeled,,,unknown,0,0,0
+C38,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C39,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C40,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+C41,100nF,CL05A104KA5NNNC,True,unmodeled,,,unknown,0,0,0
+J10,Conn_01x02,,True,unmodeled,,,unknown,0,0,0
+J11,Conn_01x06,61300611121,True,unmodeled,,,unknown,0,0,0
+R34,10k,RC0402FR-0710KL,True,pull,/RP2040/QSPI_CLK,3.3,trial OK,3,2,1
+R35,10k,RC0402FR-0710KL,True,pull,/RP2040/QSPI_SD2,3.3,trial OK,3,2,1
+R36,10k,RC0402FR-0710KL,True,pull,/RP2040/RUN,3.3,trial OK,3,2,1
+R37,1k,CR0402-FX-1001GLF,True,unmodeled,,,unknown,0,0,0
+R38,10k,RC0402FR-0710KL,True,pull,/RP2040/QSPI_SD3,3.3,trial OK,3,2,1
+R39,10k,RC0402FR-0710KL,True,pull,/RP2040/QSPI_SD0,3.3,trial OK,3,2,1
+R40,10k,RC0402FR-0710KL,True,pull,/RP2040/QSPI_SD1,3.3,trial OK,3,2,1
+U5,W25Q32JVSS,W25Q32JVSSIQ,True,unmodeled,,,unknown,0,0,0
+U6,RP2040,SC0914(13),False,unmodeled,,,unknown,0,0,0
+Y1,12.0MHz,830108206909,True,unmodeled,,,unknown,0,0,0

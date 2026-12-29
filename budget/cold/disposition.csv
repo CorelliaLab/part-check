@@ -1,0 +1,20 @@
+ref,signal,role,result,reasons,different_values,release
+R101,/CLKMOD0,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R102,/CLKMOD1,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R107,/BKPT-,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R108,/DSCLK,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R109,/DSI,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R110,/DSO,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R111,/JTAG_EN,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R112,/RCON-,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R118,/IRQ-1,pull,DC ONLY,confirm application limits and exact parts,RC0805FR-0711KL,BLOCKED
+R119,/IRQ-2,pull,DC ONLY,confirm application limits and exact parts,RC0805FR-0711KL,BLOCKED
+R120,/IRQ-3,pull,DC ONLY,confirm application limits and exact parts,RC0805FR-0711KL,BLOCKED
+R123,/IRQ-6,pull,DC ONLY,confirm application limits and exact parts,RC0805FR-0711KL,BLOCKED
+R301,/xilinx/TCK,pull,HOLD,baseline outside assumed limits,,BLOCKED
+R201,Net-(U201A-E),pull,DC ONLY,confirm application limits and exact parts,RC0805FR-0711KL,BLOCKED
+R205,Net-(U202-T2IN),pull,HOLD,connected supply discrepancy,,BLOCKED
+R207,Net-(LED205-A),LED,HOLD,baseline outside assumed limits,,BLOCKED
+R208,Net-(U203-T2IN),pull,HOLD,connected supply discrepancy,,BLOCKED
+R210,Net-(U205-Rsl),pull,HOLD,baseline outside assumed limits | connected supply discrepancy | check slope control function,,BLOCKED
+R215,Net-(U204-T1IN),pull,HOLD,connected supply discrepancy,,BLOCKED
